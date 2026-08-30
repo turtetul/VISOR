@@ -8,6 +8,7 @@
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Val SSIM](https://img.shields.io/badge/Val_SSIM-0.9535-brightgreen)
 ![Val PSNR](https://img.shields.io/badge/Val_PSNR-33.98_dB-brightgreen)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1pWNzY0XNq_m-cbBj8Mp1-3tD6ThHQgxa?usp=sharing)
 
 > "AI in medicine often fails not in the laboratory, but in the muddy reality of rural clinics. VISOR fixes the input before the diagnosis even begins."
 
@@ -105,7 +106,13 @@ We believe a model that is honest about its boundaries is more trustworthy than 
 
 ## 💻 Quick Start
 
-VISOR is currently distributed as a set of Google Colab notebooks (GPU-accelerated, no local setup required). A packaged CLI pipeline is planned for v2.0.
+VISOR is distributed as a single, self-contained Google Colab notebook (GPU-accelerated, no local setup required) covering the full pipeline: synthetic data degradation → U-Net training → real-world (SCIN) inference.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1pWNzY0XNq_m-cbBj8Mp1-3tD6ThHQgxa?usp=sharing)
+
+Click the badge above to open and run `VISOR.v1.0.ipynb` directly in Google Colab — no cloning or local setup required.
+
+**Alternatively, clone the repo and run it yourself:**
 
 ```bash
 # 1. Clone the repository
@@ -128,12 +135,12 @@ matplotlib
 tqdm
 ```
 
-**Notebooks (run in this order):**
-1. `01_data_degradation.ipynb` — generates the synthetic noisy/clean paired dataset.
-2. `02_train_unet.ipynb` — trains the Edge-Aware U-Net and saves `visor_unet_best.pth`.
-3. `03_scin_inference.ipynb` — runs inference on real-world (SCIN) images and produces before/after comparisons.
+The notebook (`VISOR.v1.0.ipynb`) is organized into three stages, run top to bottom:
+1. **Data Degradation** — generates the synthetic noisy/clean paired dataset.
+2. **U-Net Training** — trains the Edge-Aware U-Net and saves `visor_unet_best.pth`.
+3. **SCIN Inference** — runs inference on real-world (SCIN) images and produces before/after comparisons.
 
-Each notebook is self-contained and designed to run end-to-end on a free-tier Colab T4 GPU.
+Designed to run end-to-end on a free-tier Colab T4 GPU.
 
 ---
 
@@ -153,9 +160,7 @@ VISOR_Project/
 │   ├── before2.jpg
 │   ├── after2.jpg
 │   └── training_curves.png
-├── 01_data_degradation.ipynb
-├── 02_train_unet.ipynb
-├── 03_scin_inference.ipynb
+├── VISOR.v1.0.ipynb
 ├── requirements.txt
 ├── LICENSE
 └── README.md
