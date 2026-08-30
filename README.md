@@ -75,8 +75,8 @@ Real examples from the validation/SCIN test set, showing the raw artifact-heavy 
 
 | Raw Clinical Image (Artifact Heavy) | VISOR Enhanced (Analysis Ready) |
 |---|---|
-| ![Before 1](./demo/before_1.jpg) | ![After 1](./demo/after_1.jpg) |
-| ![Before 2](./demo/before_2.jpg) | ![After 2](./demo/after_2.jpg) |
+| ![Before 1](./demo/before1.jpg) | ![After 1](./demo/after1.jpg) |
+| ![Before 2](./demo/before2.jpg) | ![After 2](./demo/after2.jpg) |
 
 ---
 
@@ -148,10 +148,10 @@ VISOR_Project/
 ├── models/
 │   └── visor_unet_best.pth     # Best checkpoint (Val SSIM 0.9535)
 ├── demo/
-│   ├── before_1.jpg
-│   ├── after_1.jpg
-│   ├── before_2.jpg
-│   ├── after_2.jpg
+│   ├── before1.jpg
+│   ├── after1.jpg
+│   ├── before2.jpg
+│   ├── after2.jpg
 │   └── training_curves.png
 ├── 01_data_degradation.ipynb
 ├── 02_train_unet.ipynb
