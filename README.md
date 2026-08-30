@@ -177,6 +177,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 ## ✍️ Author
 
 **Zekiye Nur Turkekul**, Medical Student
-📧 [your-email@example.com] · 🔗 [LinkedIn/GitHub profile link]
+📧 [nurtrkkl1881@gmail.com] · 🔗 [[LinkedIn](https://www.linkedin.com/signup/public-profile-join?vieweeVanityName=nur-t%C3%BCrkekul-569283312&trk=public_profile-settings_top-card-primary-button-join-to-view-profile)/[GitHub profile link](https://github.com/turtetul)]
 
 *Contributions, issues, and pull requests are welcome.*
